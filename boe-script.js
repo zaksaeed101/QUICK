@@ -3529,13 +3529,29 @@ const boeData = {
     amount: "7,431.56 GHS",
     pdfDate: "20/11/2026 18:23:52",
   },
-  41126973651: {
-    billNo: "AFO1-G-41126973651-01",
-    boe: "41126973651",
-    tin: "U2611210247",
+  41126992618: {
+    billNo: "AFO1-G-41126992618-01",
+    boe: "41126992618",
+    tin: "U2611270363",
+    payerName: "GIFTY DUFIE",
+    amount: "15,415.66 GHS",
+    pdfDate: "27/11/2026 19:54:30",
+  },
+  41126992653: {
+    billNo: "AFO1-G-41126992653-01",
+    boe: "41126992653",
+    tin: "U2611270381",
     payerName: "ELVIS OPOKU",
-    amount: "3,469.14 GHS",
-    pdfDate: "21/11/2026 17:14:30",
+    amount: "3,473.52 GHS",
+    pdfDate: "27/11/2026 20:14:30",
+  },
+  41126994772: {
+    billNo: "AFO1-G-41126994772-01",
+    boe: "41126994772",
+    tin: "U2611280261",
+    payerName: "PAUL ADOM",
+    amount: "2,806.55 GHS",
+    pdfDate: "28/11/2026 16:46:36",
   },
 };
 
