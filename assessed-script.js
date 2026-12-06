@@ -3744,6 +3744,51 @@ const assessedData = {
       "This is a Customs Electronically Validated Entry Customs Assessment accepted by Declarant",
     tracking: "Declaration Tracking",
   },
+  41226734106: {
+    boe_no: "41226734106",
+    status: "Assessed",
+    pdf_date: "05/12/2026 17:03:36",
+    amount: "3,216.01 GHS",
+    watermark:
+      "This is a Customs Electronically Validated Entry Customs Assessment accepted by Declarant",
+    tracking: "Declaration Tracking",
+  },
+  41226733104: {
+    boe_no: "41226733104",
+    status: "Assessed",
+    pdf_date: "04/12/2026 18:23:30",
+    amount: "7,448.17 GHS",
+    watermark:
+      "This is a Customs Electronically Validated Entry Customs Assessment accepted by Declarant",
+    tracking: "Declaration Tracking",
+  },
+  41226733118: {
+    boe_no: "41226733118",
+    status: "Assessed",
+    pdf_date: "04/12/2026 19:54:23",
+    amount: "15,438.14 GHS",
+    watermark:
+      "This is a Customs Electronically Validated Entry Customs Assessment accepted by Declarant",
+    tracking: "Declaration Tracking",
+  },
+  41226733156: {
+    boe_no: "41226733156",
+    status: "Assessed",
+    pdf_date: "04/12/2026 20:08:12",
+    amount: "15,859.01 GHS",
+    watermark:
+      "This is a Customs Electronically Validated Entry Customs Assessment accepted by Declarant",
+    tracking: "Declaration Tracking",
+  },
+  41226733183: {
+    boe_no: "41226733183",
+    status: "Assessed",
+    pdf_date: "04/12/2026 20:26:59",
+    amount: "15,567.35 GHS",
+    watermark:
+      "This is a Customs Electronically Validated Entry Customs Assessment accepted by Declarant",
+    tracking: "Declaration Tracking",
+  },
 };
 
 // Step 2: Get Query Param
