@@ -3593,6 +3593,46 @@ const boeData = {
     amount: "15,567.35 GHS",
     pdfDate: "04/12/2026 20:26:59",
   },
+  41226756404: {
+    billNo: "AFO1-G-41226756404-01",
+    boe: "41226756404",
+    tin: "U2612110389",
+    payerName: "CYNTHIA KUMAH",
+    amount: "15,859.01 GHS",
+    pdfDate: "11/12/2026 20:49:12",
+  },
+  41226756389: {
+    billNo: "AFO1-G-41226756389-01",
+    boe: "41226756389",
+    tin: "U2612110361",
+    payerName: "GEORGE MENSAH",
+    amount: "15,567.35 GHS",
+    pdfDate: "11/12/2026 20:26:59",
+  },
+  41226756357: {
+    billNo: "AFO1-G-41226756357-01",
+    boe: "41226756357",
+    tin: "U2612110327",
+    payerName: "AFIA ADOMAA",
+    amount: "7,448.17 GHS",
+    pdfDate: "11/12/2026 18:23:30",
+  },
+  41226756936: {
+    billNo: "AFO1-G-41226756936-01",
+    boe: "41226756936",
+    tin: "U2612120267",
+    payerName: "GRACE MENSAH",
+    amount: "2,430.89 GHS",
+    pdfDate: "12/12/2026 16:27:09",
+  },
+  41226756913: {
+    billNo: "AFO1-G-41226756913-01",
+    boe: "41226756913",
+    tin: "U2612120245",
+    payerName: "ELVIS OPOKU",
+    amount: "3,473.52 GHS",
+    pdfDate: "12/12/2026 16:27:09",
+  },
 };
 
 // Function to get query parameter from URL
