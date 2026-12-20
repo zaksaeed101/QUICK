@@ -3834,6 +3834,42 @@ const assessedData = {
       "This is a Customs Electronically Validated Entry Customs Assessment accepted by Declarant",
     tracking: "Declaration Tracking",
   },
+  41226776806: {
+    boe_no: "41226776806",
+    status: "Assessed",
+    pdf_date: "18/12/2026 18:23:34",
+    amount: "7,448.17 GHS",
+    watermark:
+      "This is a Customs Electronically Validated Entry Customs Assessment accepted by Declarant",
+    tracking: "Declaration Tracking",
+  },
+  41226776859: {
+    boe_no: "41226776859",
+    status: "Assessed",
+    pdf_date: "18/12/2026 20:21:12",
+    amount: "15,864.88 GHS",
+    watermark:
+      "This is a Customs Electronically Validated Entry Customs Assessment accepted by Declarant",
+    tracking: "Declaration Tracking",
+  },
+  41226776859: {
+    boe_no: "41226776859",
+    status: "Assessed",
+    pdf_date: "18/12/2026 20:21:12",
+    amount: "15,864.88 GHS",
+    watermark:
+      "This is a Customs Electronically Validated Entry Customs Assessment accepted by Declarant",
+    tracking: "Declaration Tracking",
+  },
+  41226776837: {
+    boe_no: "41226776837",
+    status: "Assessed",
+    pdf_date: "18/12/2026 19:38:30",
+    amount: "15,451.72 GHS",
+    watermark:
+      "This is a Customs Electronically Validated Entry Customs Assessment accepted by Declarant",
+    tracking: "Declaration Tracking",
+  },
 };
 
 // Step 2: Get Query Param
